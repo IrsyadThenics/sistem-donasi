@@ -1,0 +1,13 @@
+email donatur ibad20@gmail.com
+password 1-8
+
+email penerima kensato@gmail.com
+password 1-8
+
+
+apa  saja yang kurang di web sistem-donasi
+1. kelola donasi ada crud (sudah)
+2. laporan menggunakan procedure (sudah) (tinggal styling)
+3. dashboard donatur di rapikan (hampir)
+4. top 5 campaign (sudah)
+5. gambar menggunakan path
